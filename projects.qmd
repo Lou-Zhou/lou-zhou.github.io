@@ -2,7 +2,7 @@
 title: "Projects"
 ---
 
-## Sports / Esports Projects
+## Projects
 
 **Goalkeeper Positioning Score: A Metric for Evaluating Goalkeeping Positioning** <br> \[[Github](https://github.com/Lou-Zhou/asi_goalkeeper_positioning)\]\[[Slides](https://docs.google.com/presentation/d/1C-Y8lqNzHA35j-SU1op6bwFSE4lLFKfJ/edit?usp=sharing&ouid=110452879737003772556&rtpof=true&sd=true)\]\[[Paper](assets/GPS_ASI2025_v2.pdf)\]\[[Recorded Talk](https://www.youtube.com/watch?v=Yg8ntON0m6U)\] <br>
 ***(Paper Talk at the 2026 American Soccer Insights Summit)***
